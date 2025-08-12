@@ -1,0 +1,28 @@
+{
+  "name": "node_js_api_challenge",
+  "version": "1.0.0",
+  "main": "server.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --experimental-strip-types server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wesley-ns/node_js_api_challenge.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wesley-ns/node_js_api_challenge/issues"
+  },
+  "homepage": "https://github.com/wesley-ns/node_js_api_challenge#readme",
+  "description": "",
+  "dependencies": {
+    "fastify": "^5.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "pino-pretty": "^13.1.1",
+    "typescript": "^5.9.2"
+  }
+}
