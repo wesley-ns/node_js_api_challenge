@@ -2,7 +2,8 @@ POST http://localhost:3333/courses
 Content-Type: application/json
 
 {
-  "title": "Curso de Node.js"
+  "title": "Curso de Node.js",
+  "description": "Um curso de Node.js"
 }
 
 ###
@@ -11,4 +12,4 @@ GET http://localhost:3333/courses
 
 ###
 
-GET http://localhost:3333/courses/1
+GET http://localhost:3333/courses/b6bf9966-503e-476f-a615-a918f8f76b0d
